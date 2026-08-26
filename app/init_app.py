@@ -12,7 +12,7 @@ def init_app():
         title=settings.TITLE,
         description=settings.DESCRIPTION,
         version=settings.VERSION,
-        servers=settings.SERVERS,
+        # servers=settings.SERVERS,
         root_path=settings.ROOT_PATH,
         docs_url=None,
         redoc_url=None,
