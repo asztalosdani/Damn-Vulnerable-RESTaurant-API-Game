@@ -5,7 +5,7 @@ docker run --rm ^
     -e SUT_URL="http://host.docker.internal:8091/openapi.json" ^
     -e MAX_TIME="30s" ^
     --pull=always ^
-harbor.rescale-project.eu/rescale-all/evomaster
+harbor.rescale-project.eu/rescale-all/brute
 
 
 docker run ^
